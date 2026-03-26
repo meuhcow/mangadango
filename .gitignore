@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+backend/venv/
+
+# Local env files
+.env
