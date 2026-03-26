@@ -12,3 +12,4 @@ backend/venv/
 
 # Local env files
 .env
+.venv/
